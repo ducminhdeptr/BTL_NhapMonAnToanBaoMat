@@ -1,0 +1,12 @@
+{
+  "type": "encrypted_packet",
+  "iv": "y8yEGYJxfUN5Hy3iwgCSCA==",
+  "cipher": "sr+hF8gJ6+lUF9/NFH4ogw==",
+  "hash": "2cc0848657ca97f2cb8ffd752ec402a4740c1eb83b6289ed06ec639036e9985a7ab726f3bf162a0afca4faf0a82f14d5fd1e1eca897da596ed05a3657ac2759c",
+  "sig": "oFRLpJKbdCIPZgs2hlgjH+ONieTOdfD2otW/nB5WQ9Bf/qIdXMi2sackXakP3x7XQVii9TLUioYEPw7GIYPB20SRsvRwFHeBM4O7K1t8ymSioZCSCKsNoHplV2pFaKibuME6LTKmbSJw6PkExxzbfvzQsjNBvbeQ8gN6pvtRMmjyRRWrKqbTu28+TA9vRXbxF/XM1EM1PvvQG82WBmo1RTVsXjYKACbS+SIYK8lbeLgPG5VrlZrnC6eJF+d1eZ/QOXv38tRIT6A/rJtPwSQizC3Lz++y1h3uQWntk6WZpE8uGK93KjpQ9OVRq2x0hDiNyzfOv2fd4CPpYfcFo961wQ==",
+  "exp": "2026-06-18T03:38:51Z",
+  "enc_session_key": "lgC06DUeicW+C/OIIzeJT65Vj9rzZw9l+0Y885+Wm/C97I/hkpvmRqCd/O2X80YWc9wXebrSfFBKxj9dm3I04cy65cIv1n59Nl2pUJt1kQXbGmWBIeObo5Q1WLZ+yX6uiYPXWHoO9qmQ6d44B8zsxB84F5WLRUtEMtdccvKpx83yWsn7a1pbw07PzHFQL8U4R0wr5SeL49RP267XadNvYDaCk+o2gXK4ZXq+c29w4BAwWnOz0WV/hqo4uiTlIBJYL6YjxembqjQhOBeZ6cS7dFREDkjzoRPVfv4c0QAEGpbjHB4qbxnF5h7f03uc2o+7JLWgZWyYbExcmuQatIzdeQ==",
+  "filename": "email.txt",
+  "timestamp": "2026-06-17T03:38:51Z",
+  "is_image": false
+}
